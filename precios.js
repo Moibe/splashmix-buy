@@ -268,6 +268,9 @@ function obtenerPreciosConFallback(pais) {
     return precios;
 }
 
+// Cuántas imágenes recibe quien compra lo decide stripe-kraken por el price_id (PAQUETES, en su catalogo.py).
+// Un precio nuevo, venga de aquí o de la API, se agrega también allá: si no, la compra se niega y no sale el link de pago.
+
 // Datos para dev (mantener como fallback)
 export const precios_dev = [
     {id:0, nombre:"🃏1 imagen", precio:"$30 mxn", cxt:"($30/imagen)",  mode: "payment", price_id: "price_1SDXvuROVpWRmEfBsAGp37kf",  imagenes: 1},
